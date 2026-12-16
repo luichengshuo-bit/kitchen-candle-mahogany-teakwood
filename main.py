@@ -3,14 +3,14 @@
 import os
 
 ENTRY_TEXT = """Mahogany Teakwood DIY Recipe Card
-(Inspired by Bath & Body Works public notes)
+(Original DIY blend inspired by Bath & Body Works public notes)
 
 1. Scale Math & Materials
 • Wax: 200.0g soy container wax
-• Fragrance (9.0% load): 18.0g total 
+• Fragrance (9.0% load): 18.0g total
   (Rich Mahogany 7.0g, Black Teakwood 5.5g, Dark Oak 3.5g, Frosted Lavender 2.0g)
 • Wick: 1 pre-tabbed CD-10 cotton wick (2.5g)
-• Vessel: 8 oz glass jar (~72mm ID)
+• Vessel: 10 oz glass jar (~75mm ID for proper headroom)
 • Pourable mass: 218.0g
 
 2. Step-by-Step Instructions
@@ -21,7 +21,7 @@ ENTRY_TEXT = """Mahogany Teakwood DIY Recipe Card
 5. Cure: Cure covered for 14 days before burning.
 
 3. Safety Note
-Trim wick to 5mm (1/4 in) before each burn. Burn on flat heat-safe surface away from drafts, never >4h, and stop when 12mm (1/2 in) of wax remains."""
+Trim wick to 5mm (1/4 in) before each burn. Burn on flat heat-safe surface away from drafts, never leave unattended, max 4h, and stop when 12mm (1/2 in) of wax remains."""
 
 def main():
     out_dir = "/output"
